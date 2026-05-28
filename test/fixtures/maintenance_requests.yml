@@ -1,0 +1,33 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  account: one
+  unit: one
+  lease: one
+  renter: one
+  title: MyString
+  description: MyText
+  category: 1
+  priority: 1
+  status: 1
+  chargeable: false
+  estimated_amount: 9.99
+  final_amount: 9.99
+  resolved_at: 2026-05-28 12:37:33
+  owner_notes: MyText
+
+two:
+  account: two
+  unit: two
+  lease: two
+  renter: two
+  title: MyString
+  description: MyText
+  category: 1
+  priority: 1
+  status: 1
+  chargeable: false
+  estimated_amount: 9.99
+  final_amount: 9.99
+  resolved_at: 2026-05-28 12:37:33
+  owner_notes: MyText

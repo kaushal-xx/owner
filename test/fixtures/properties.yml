@@ -1,0 +1,25 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  account: one
+  name: MyString
+  property_type: 1
+  address_line1: MyString
+  address_line2: MyString
+  city: MyString
+  state: MyString
+  postal_code: MyString
+  country: MyString
+  notes: MyText
+
+two:
+  account: two
+  name: MyString
+  property_type: 1
+  address_line1: MyString
+  address_line2: MyString
+  city: MyString
+  state: MyString
+  postal_code: MyString
+  country: MyString
+  notes: MyText

@@ -1,0 +1,19 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  account: one
+  invoice: one
+  amount: 9.99
+  paid_at: 2026-05-28 12:37:35
+  payment_method: 1
+  reference_number: MyString
+  notes: MyText
+
+two:
+  account: two
+  invoice: two
+  amount: 9.99
+  paid_at: 2026-05-28 12:37:35
+  payment_method: 1
+  reference_number: MyString
+  notes: MyText

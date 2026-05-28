@@ -1,0 +1,29 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  account: one
+  lease: one
+  unit: one
+  renter: one
+  report_type: 1
+  status: 1
+  owner_notes: MyText
+  renter_notes: MyText
+  approved_at: 2026-05-28 12:37:32
+  approved_by_name: MyString
+  approval_ip: MyString
+  signature: MyText
+
+two:
+  account: two
+  lease: two
+  unit: two
+  renter: two
+  report_type: 1
+  status: 1
+  owner_notes: MyText
+  renter_notes: MyText
+  approved_at: 2026-05-28 12:37:32
+  approved_by_name: MyString
+  approval_ip: MyString
+  signature: MyText

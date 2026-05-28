@@ -1,0 +1,25 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  account: one
+  lease: one
+  renter: one
+  number: MyString
+  due_date: 2026-05-28
+  period_start: 2026-05-28
+  period_end: 2026-05-28
+  status: 1
+  subtotal: 9.99
+  total: 9.99
+
+two:
+  account: two
+  lease: two
+  renter: two
+  number: MyString
+  due_date: 2026-05-28
+  period_start: 2026-05-28
+  period_end: 2026-05-28
+  status: 1
+  subtotal: 9.99
+  total: 9.99
