@@ -12,6 +12,6 @@ class CreateInvoiceItems < ActiveRecord::Migration[8.1]
       t.timestamps
     end
 
-    add_index :invoice_items, [:source_type, :source_id]
+    add_index :invoice_items, [ :source_type, :source_id ]
   end
 end

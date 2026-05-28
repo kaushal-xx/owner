@@ -10,6 +10,6 @@ class CreateRooms < ActiveRecord::Migration[8.1]
       t.timestamps
     end
 
-    add_index :rooms, [:unit_id, :name]
+    add_index :rooms, [ :unit_id, :name ]
   end
 end

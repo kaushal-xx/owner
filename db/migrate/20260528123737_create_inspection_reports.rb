@@ -17,7 +17,7 @@ class CreateInspectionReports < ActiveRecord::Migration[8.1]
       t.timestamps
     end
 
-    add_index :inspection_reports, [:account_id, :status]
-    add_index :inspection_reports, [:lease_id, :report_type]
+    add_index :inspection_reports, [ :account_id, :status ]
+    add_index :inspection_reports, [ :lease_id, :report_type ]
   end
 end

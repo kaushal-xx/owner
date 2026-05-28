@@ -14,6 +14,6 @@ class CreateInspectionItems < ActiveRecord::Migration[8.1]
       t.timestamps
     end
 
-    add_index :inspection_items, [:account_id, :renter_response]
+    add_index :inspection_items, [ :account_id, :renter_response ]
   end
 end

@@ -8,6 +8,6 @@ class CreateAccountMemberships < ActiveRecord::Migration[8.1]
       t.timestamps
     end
 
-    add_index :account_memberships, [:account_id, :user_id], unique: true
+    add_index :account_memberships, [ :account_id, :user_id ], unique: true
   end
 end

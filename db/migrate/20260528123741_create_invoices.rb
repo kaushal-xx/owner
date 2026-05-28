@@ -15,8 +15,8 @@ class CreateInvoices < ActiveRecord::Migration[8.1]
       t.timestamps
     end
 
-    add_index :invoices, [:account_id, :number], unique: true
-    add_index :invoices, [:account_id, :status]
-    add_index :invoices, [:renter_id, :due_date]
+    add_index :invoices, [ :account_id, :number ], unique: true
+    add_index :invoices, [ :account_id, :status ]
+    add_index :invoices, [ :renter_id, :due_date ]
   end
 end

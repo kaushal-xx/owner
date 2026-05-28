@@ -14,7 +14,7 @@ class CreateInventoryItems < ActiveRecord::Migration[8.1]
       t.timestamps
     end
 
-    add_index :inventory_items, [:account_id, :name]
-    add_index :inventory_items, [:room_id, :category]
+    add_index :inventory_items, [ :account_id, :name ]
+    add_index :inventory_items, [ :room_id, :category ]
   end
 end

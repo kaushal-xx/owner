@@ -19,7 +19,7 @@ class CreateMaintenanceRequests < ActiveRecord::Migration[8.1]
       t.timestamps
     end
 
-    add_index :maintenance_requests, [:account_id, :status]
-    add_index :maintenance_requests, [:unit_id, :status]
+    add_index :maintenance_requests, [ :account_id, :status ]
+    add_index :maintenance_requests, [ :unit_id, :status ]
   end
 end

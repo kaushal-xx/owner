@@ -15,8 +15,8 @@ class CreateLeases < ActiveRecord::Migration[8.1]
       t.timestamps
     end
 
-    add_index :leases, [:account_id, :status]
-    add_index :leases, [:unit_id, :status]
-    add_index :leases, [:renter_id, :status]
+    add_index :leases, [ :account_id, :status ]
+    add_index :leases, [ :unit_id, :status ]
+    add_index :leases, [ :renter_id, :status ]
   end
 end

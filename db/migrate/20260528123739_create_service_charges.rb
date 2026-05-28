@@ -15,7 +15,7 @@ class CreateServiceCharges < ActiveRecord::Migration[8.1]
       t.timestamps
     end
 
-    add_index :service_charges, [:account_id, :active]
-    add_index :service_charges, [:lease_id, :charge_type]
+    add_index :service_charges, [ :account_id, :active ]
+    add_index :service_charges, [ :lease_id, :charge_type ]
   end
 end

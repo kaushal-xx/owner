@@ -12,6 +12,6 @@ class CreatePayments < ActiveRecord::Migration[8.1]
       t.timestamps
     end
 
-    add_index :payments, [:account_id, :paid_at]
+    add_index :payments, [ :account_id, :paid_at ]
   end
 end

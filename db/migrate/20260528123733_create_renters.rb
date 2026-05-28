@@ -13,7 +13,7 @@ class CreateRenters < ActiveRecord::Migration[8.1]
       t.timestamps
     end
 
-    add_index :renters, [:account_id, :full_name]
-    add_index :renters, [:account_id, :phone]
+    add_index :renters, [ :account_id, :full_name ]
+    add_index :renters, [ :account_id, :phone ]
   end
 end
