@@ -1,0 +1,21 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  account: one
+  full_name: MyString
+  phone: MyString
+  email: MyString
+  emergency_contact_name: MyString
+  emergency_contact_phone: MyString
+  status: 1
+  notes: MyText
+
+two:
+  account: two
+  full_name: MyString
+  phone: MyString
+  email: MyString
+  emergency_contact_name: MyString
+  emergency_contact_phone: MyString
+  status: 1
+  notes: MyText

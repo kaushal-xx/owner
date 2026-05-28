@@ -1,0 +1,25 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  account: one
+  lease: one
+  unit: one
+  name: MyString
+  description: MyText
+  charge_type: 1
+  amount: 9.99
+  starts_on: 2026-05-28
+  ends_on: 2026-05-28
+  active: false
+
+two:
+  account: two
+  lease: two
+  unit: two
+  name: MyString
+  description: MyText
+  charge_type: 1
+  amount: 9.99
+  starts_on: 2026-05-28
+  ends_on: 2026-05-28
+  active: false

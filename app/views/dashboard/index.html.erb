@@ -1,0 +1,43 @@
+<% content_for :title, "Owner dashboard" %>
+
+<header class="page-header">
+  <div>
+    <p class="eyebrow">Rental property management</p>
+    <h1><%= @account&.name || "Owner dashboard" %></h1>
+    <p>Track properties, renters, move-in verification, billing, service charges, and repair requests from one place.</p>
+  </div>
+</header>
+
+<section class="metric-grid">
+  <article>
+    <strong><%= @properties_count %></strong>
+    <span>Properties</span>
+  </article>
+  <article>
+    <strong><%= @units_count %></strong>
+    <span>Rental units</span>
+  </article>
+  <article>
+    <strong><%= @renters_count %></strong>
+    <span>Renters</span>
+  </article>
+  <article>
+    <strong><%= @open_requests_count %></strong>
+    <span>Open requests</span>
+  </article>
+  <article>
+    <strong><%= @unpaid_invoices_count %></strong>
+    <span>Unpaid invoices</span>
+  </article>
+</section>
+
+<section class="feature-list">
+  <h2>Development foundation started</h2>
+  <ul>
+    <li>Owner account signup and authentication</li>
+    <li>Properties, units, rooms, and inventory items with image uploads</li>
+    <li>Move-in/move-out inspection reports with renter approval fields</li>
+    <li>Maintenance/service requests with optional charge tracking</li>
+    <li>Recurring or one-time service charges, invoices, and payments</li>
+  </ul>
+</section>

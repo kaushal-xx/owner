@@ -1,0 +1,104 @@
+/* Simple mobile-first foundation for the early MVP screens. */
+:root {
+  color-scheme: light;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: #172033;
+  background: #f6f8fb;
+}
+
+body {
+  margin: 0;
+  padding: 2rem;
+}
+
+a {
+  color: #2457c5;
+}
+
+.auth-card,
+.page-header,
+.feature-list {
+  max-width: 720px;
+  margin: 0 auto 1.5rem;
+  padding: 1.5rem;
+  background: #ffffff;
+  border: 1px solid #e3e8f0;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgb(23 32 51 / 8%);
+}
+
+.stacked-form {
+  display: grid;
+  gap: 0.85rem;
+}
+
+input,
+button,
+input[type="submit"] {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 0.85rem 1rem;
+  border: 1px solid #ccd6e3;
+  border-radius: 10px;
+  font: inherit;
+}
+
+input[type="submit"] {
+  border: 0;
+  color: #ffffff;
+  background: #2457c5;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.flash {
+  padding: 0.85rem 1rem;
+  border-radius: 10px;
+  margin-bottom: 1rem;
+}
+
+.flash-alert {
+  color: #8a1f1f;
+  background: #ffe8e8;
+}
+
+.flash-notice {
+  color: #135a2d;
+  background: #e6f7ec;
+}
+
+.muted,
+.eyebrow {
+  color: #5f6f86;
+}
+
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.metric-grid {
+  max-width: 960px;
+  margin: 0 auto 1.5rem;
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+}
+
+.metric-grid article {
+  padding: 1.25rem;
+  background: #ffffff;
+  border: 1px solid #e3e8f0;
+  border-radius: 16px;
+}
+
+.metric-grid strong {
+  display: block;
+  font-size: 2rem;
+}
+
+.feature-list li {
+  margin: 0.5rem 0;
+}
